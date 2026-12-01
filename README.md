@@ -2,7 +2,7 @@
 
 | **Name:** |NIKHITAA A| **Reg. No.:** |26010697 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |22/11/2026 | **Batch / Section:** |26ODJ082 |
 
 ---
 
@@ -74,37 +74,32 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = 7V       Frequency f = 1000 Hz       Null voltage = 0 V**
+**Input voltage Vin = 10V       Frequency f = 1000 Hz       Null voltage = 0 V**
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 |0.5|0.22|
-| 2 |1.0 |0.44 |
-| 3 |1.5 |0.66 |
-| 4 |2.0 |0.88 |
-| 5 |2.5 |1.10 |
-| 6 |3.0 |1.32 |
-| 7 |3.5 |1.54 |
-| 8 |4.0 |1.76 |
-| 9 |4.5 |1.98 |
-| 10 |5.0 |2.20 |
+| 1 |1|17V|
+| 2 |2|34V|
+| 3 |3|51V|
+| 4 |4|68V|
+| 5 |5|85V|
+| 6 |6|102V|
+
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 |-0.5|-0.22|
-| 2 |-1.0 |-0.44 |
-| 3 |-1.5 |-0.66 |
-| 4 |-2.0 |-0.88 |
-| 5 |-2.5 |-1.10 |
-| 6 |-3.0 |-1.32 |
-| 7 |-3.5 |-1.54 |
-| 8 |-4.0 |-1.76 |
-| 9 |-4.5 |-1.98 |
-| 10 |-5.0 |-2.20 |
+| 1 |-1|17V|
+| 2 |-2|34V|
+| 3 |-3|51V|
+| 4 |-4|68V|
+| 5 |-5|85V|
+| 6 |-6|102V|
+
+
 ## FORMULA
 
 - **Sensitivity S = ΔVo / Δx (V/mm)**
